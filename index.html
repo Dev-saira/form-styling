@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Styling</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form action="" method="post">
+    
+        <div>
+          <!-- Name -->
+          <label for="name">Name :</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Enter your name "
+            required
+            pattern="[A-Za-z]+"
+            autofocus
+          />
+        </div>
+        <!-- Radio -->
+        <div class="options-wrapper">
+          <p>Gender :</p>
+          <div class="radio-group">
+            <input
+              type="radio"
+              name="gender"
+              id="female"
+              value="female"
+              checked
+            />
+            <label for="female">Female</label>
+          </div>
+          <div class="radio-group">
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">Male</label>
+          </div>
+
+          <div class="radio-group">
+            <input type="radio" name="gender" id="other" value="other" />
+            <label for="other">Other</label>
+          </div>
+        </div>
+        <!-- Checkboxes -->
+        <div class="options-wrapper">
+          <p>Hobby :</p>
+          <div class="checkbox-group">
+            <input type="checkbox" name="hobby" id="option1" />
+            <label for="option1">Music</label>
+          </div>
+          <div class="checkbox-group">
+            <input type="checkbox" name="hobby" id="option2" />
+            <label for="option2">Coding</label>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" name="hobby" id="option3" />
+            <label for="option3">Painting</label>
+          </div>
+        </div>
+        <!-- Email -->
+        <div>
+          <label for="email">Email Address: </label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Enter email"
+            required
+          />
+        </div>
+        <!-- Password -->
+        <div>
+          <label for="password">Password: </label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Enter password"
+            required
+          />
+        </div>
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    
+    </form>
+  </body>
+</html>

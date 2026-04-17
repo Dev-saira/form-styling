@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+form {
+    max-width: 500px;
+    margin: 80px auto;
+}
+
+div {
+    margin-bottom: 15px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 0.7rem 1rem;
+    border: 1.4px solid rgb(158, 158, 158);
+    margin: 5px;
+    outline: none;
+    border-radius:4px ;
+    display: block;
+    width: 100%;
+}
+label {
+    display: block;
+    margin-bottom: 4px;
+}
+button{
+    padding:10px 15px;
+    margin: 10px 7px;
+    background-color:#0288D1 ;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: opacity 0.3s ease;
+}
+button:hover{
+    opacity: 0.8;
+}
+input::placeholder{
+    color: gray;
+    font-size: 12px;
+}
+input:focus{
+    border:1px solid #0288D1 ;
+    box-shadow: 0 0 0 3px rgba(2, 136, 209, 0.2);
+}
+input:not(:placeholder-shown):invalid{
+    border: 1.4px solid red;
+    box-shadow: none;
+}
+input:not(:placeholder-shown):valid{
+    border: 1.4px solid green;
+    box-shadow: none;
+}
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #0288D1;
+}
+
+.radio-group,.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+.options-wrapper {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.radio-group label,
+.checkbox-group label {
+    display: inline;
+    margin-bottom: 0;
+}
